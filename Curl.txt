@@ -1,0 +1,2 @@
+curl --location 'http://fleet.mgmt:8002/api/method/fleet_mgmt.api.hello.hello?name=Shrey' \
+--header 'Content-Type: application/json'

@@ -1,5 +1,21 @@
 import frappe
 
+@frappe.whitelist(allow_guest=True)
+def get_all_trips():
+	"""Get all trips for the logged-in user or active drivers."""
+	user = frappe.session.user
+	if user == "Administrator" or "Fleet Manager" in frappe.get_roles(user) or "Fleet Administrator" in frappe.get_roles(user):
+		return frappe.get_list(
+			"Trip",
+			fields=["name", "vehicle", "driver", "origin", "destination", "planned_start", "status"],
+		)
+
+	# If logged in as driver, filter by driver user mapping if available
+	return frappe.get_list(
+		"Trip",
+		filters={"driver": user},
+		fields=["name", "vehicle", "driver", "origin", "destination", "planned_start", "status"],
+	)
 
 @frappe.whitelist()
 def get_my_active_trips():
