@@ -1,0 +1,163 @@
+{
+ "charts": [
+  {
+   "chart_name": "Vehicles by Status",
+   "label": "Vehicles by Status"
+  },
+  {
+   "chart_name": "Trips by Status",
+   "label": "Trips by Status"
+  }
+ ],
+ "content": "[{\"id\":\"hdr_shortcuts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Shortcuts</b></span>\",\"col\":12}},{\"id\":\"sc_vehicle\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Vehicle\",\"col\":3}},{\"id\":\"sc_driver\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Driver\",\"col\":3}},{\"id\":\"sc_location\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Fleet Location\",\"col\":3}},{\"id\":\"sc_trip\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Trip\",\"col\":3}},{\"id\":\"sc_maint\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Maintenance Request\",\"col\":3}},{\"id\":\"hdr_cards\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Operational Overview</b></span>\",\"col\":12}},{\"id\":\"nc_avail\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Available Vehicles\",\"col\":3}},{\"id\":\"nc_active\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Active Trips\",\"col\":3}},{\"id\":\"nc_pending\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Pending Approval Trips\",\"col\":3}},{\"id\":\"nc_maint\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Vehicles Under Maintenance\",\"col\":3}},{\"id\":\"hdr_charts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Fleet & Trip Analytics</b></span>\",\"col\":12}},{\"id\":\"ch_veh\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Vehicles by Status\",\"col\":6}},{\"id\":\"ch_trip\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Trips by Status\",\"col\":6}},{\"id\":\"hdr_links\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Masters & Reports</b></span>\",\"col\":12}},{\"id\":\"card_masters\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":6}},{\"id\":\"card_reports\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":6}}]",
+ "creation": "2026-12-08 10:30:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "truck",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Fleet Operations",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Vehicle",
+   "link_count": 0,
+   "link_to": "Vehicle",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Driver",
+   "link_count": 0,
+   "link_to": "Driver",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Fleet Location",
+   "link_count": 0,
+   "link_to": "Fleet Location",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Trip Expense and Utilisation Summary",
+   "link_count": 0,
+   "link_to": "Trip Expense and Utilisation Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Maintenance Due and Open Requests",
+   "link_count": 0,
+   "link_to": "Maintenance Due and Open Requests",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-08 10:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Fleet Management",
+ "name": "Fleet Operations",
+ "number_cards": [
+  {
+   "label": "Available Vehicles",
+   "number_card_name": "Available Vehicles"
+  },
+  {
+   "label": "Active Trips",
+   "number_card_name": "Active Trips"
+  },
+  {
+   "label": "Pending Approval Trips",
+   "number_card_name": "Pending Approval Trips"
+  },
+  {
+   "label": "Vehicles Under Maintenance",
+   "number_card_name": "Vehicles Under Maintenance"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Vehicle",
+   "link_to": "Vehicle",
+   "stats_filter": "[[\"Vehicle\",\"status\",\"=\",\"Available\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Driver",
+   "link_to": "Driver",
+   "stats_filter": "[[\"Driver\",\"status\",\"=\",\"Active\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Fleet Location",
+   "link_to": "Fleet Location",
+   "stats_filter": "[[\"Fleet Location\",\"is_active\",\"=\",1,false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Trip",
+   "link_to": "Trip",
+   "stats_filter": "[[\"Trip\",\"status\",\"in\",[\"Pending Approval\",\"Approved\",\"In Progress\"],false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Maintenance Request",
+   "link_to": "Maintenance Request",
+   "stats_filter": "[[\"Maintenance Request\",\"status\",\"in\",[\"Open\",\"In Progress\"],false]]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Fleet Operations"
+}

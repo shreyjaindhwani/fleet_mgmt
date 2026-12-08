@@ -1,0 +1,20 @@
+{
+ "creation": "2026-12-08 10:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Vehicle",
+ "filters_json": "[[\"Vehicle\",\"status\",\"=\",\"Maintenance\",false]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Vehicles Under Maintenance",
+ "modified": "2026-12-08 10:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Fleet Management",
+ "name": "Vehicles Under Maintenance",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}
