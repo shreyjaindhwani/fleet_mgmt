@@ -1011,4 +1011,4 @@ the POC:
 
 > Documentation URLs and installation prerequisites can change between
 > Frappe releases. Confirm the selected release's documentation and
-> supported dependency matrix before implementation.
+> supported dependency matrix before implementation
